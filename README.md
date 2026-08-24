@@ -51,7 +51,7 @@
 
 <div align="center">
 
-![EXIST-D's GitHub stats](https://github-readme-stats.vercel.app/api?username=EXIST-D&show_icons=true&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=8B5CF6&text_color=6B7280)
+![EXIST-D's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EXIST-D&theme=2077)
 
 </div>
 
