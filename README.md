@@ -19,7 +19,7 @@
 ## 关于我
 
 - 🎓 中国地质大学（北京）应用统计专业硕士研究生，预计 2028 年毕业
-- 🔬 研究兴趣：应用统计、机器学习与深度学习
+- 🔬 研究兴趣：AI 应用开发、Agent 构建、机器学习与深度学习
 - 🤖 当前关注：AI Agent 开发、大模型应用与研究流程自动化
 - 📊 常用工具：R、Python
 - 🧭 希望用统计方法理解问题，也希望用 Agent 把研究过程做得更高效、更可靠
@@ -38,7 +38,6 @@
 | --- | --- | --- |
 | [MedStatForge](https://github.com/EXIST-D/MedStatForge) | 可审计、可复现的医学统计 Agent + RAG 研究工作台 | Agent、RAG、医学统计 |
 | [SPSS Academic Workflow](https://github.com/EXIST-D/spss-academic-workflow) | 面向中文实证研究的 SPSS Agent Skill，覆盖统计分析、结果整理、LaTeX 论文与 PDF 输出 | SPSS、实证研究、Agent Skill |
-| [EXIST-D Blog](https://github.com/EXIST-D/exist.github.io) | 基于 Astro 构建的个人博客与项目作品集 | Astro、Markdown、GitHub Pages |
 
 ## 正在学习
 
