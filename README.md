@@ -45,6 +45,7 @@
 | [MedStatForge](https://github.com/EXIST-D/MedStatForge) | 可审计、可复现的医学统计 Agent + RAG 研究工作台 | Agent、RAG、医学统计 |
 | [WeiJin（未尽）](https://github.com/EXIST-D/WeiJin) | 融合文学书库、人格与长期记忆的本地个人 Agent 工作台 | Agent、RAG、人格、记忆 |
 | [SPSS Academic Workflow](https://github.com/EXIST-D/spss-academic-workflow) | 面向中文实证研究的 SPSS Agent Skill，覆盖统计分析、结果整理、LaTeX 论文与 PDF 输出 | SPSS、实证研究、Agent Skill |
+| [Interview Bank](https://github.com/EXIST-D/Interview-bank) | 从面试题截图提取题目，完成语义分类、同义题合并与来源核验，并生成答案版和自测版报告 | 面试题库、Agent Skill、知识整理 |
 
 ## 正在学习
 
