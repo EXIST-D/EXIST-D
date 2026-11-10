@@ -26,26 +26,34 @@
 
 ## 当前项目
 
-### [MedStatForge](https://github.com/EXIST-D/MedStatForge)
+### [PixelCampus（像素校园）](https://github.com/EXIST-D/PixelCampus)
 
-面向医学统计研究的本地优先 **Agent + RAG 工作台**。将私有文献、研究数据、统计方法、人工确认与结果交付连接成可追溯、可审阅、可复现的研究分析流程。
+以河北工程大学新校区为原型的 **2D 多人网页游戏**。按真实校园布局制作地图，用程序生成像素场景，玩家可以一起逛校园、骑车、钓鱼。
 
-`Agent` · `RAG` · `Medical Statistics` · `Research Automation` · `Local-first`
+`Phaser 3` · `TypeScript` · `2D 多人游戏` · `程序化像素美术`
 
-### [WeiJin（未尽）](https://github.com/EXIST-D/WeiJin)
+### [Interview Bank](https://github.com/EXIST-D/Interview-bank)
 
-本地部署的个人文学文化 **Agent 工作台**。将开放文学作品、混合 RAG、可编辑人格、经确认的长期记忆与文化书架连接起来，打造可追溯、可审阅、能够持续生长的个人书房。
+面向 Codex、Claude Code 等工具的 **面试题整理与备考 Skill**。从截图、网页和音视频中提取面试题，分类去重，为参考答案核对出处，并生成复习版和自测版报告。
 
-`Agent` · `RAG` · `Persona` · `Long-term Memory` · `Local-first`
+`Agent Skill` · `面试题库` · `语义去重` · `来源核验`
+
+### [Gleaner（拾穗）](https://github.com/EXIST-D/Gleaner)
+
+在本机运行的 **面经采集工具**。支持归档牛客面试真题和题解，也能从多个平台收集面经帖子，初筛去重后将素材交给 Interview Bank 抽题和整理。
+
+`Python` · `多平台采集` · `离线归档` · `Interview Bank`
 
 ## 精选项目
 
 | 项目 | 简介 | 关键词 |
 | --- | --- | --- |
+| [PixelCampus（像素校园）](https://github.com/EXIST-D/PixelCampus) | 以河北工程大学新校区为原型的 2D 多人像素网页游戏 | Phaser 3、TypeScript、程序化美术 |
+| [Interview Bank](https://github.com/EXIST-D/Interview-bank) | 将截图、网页和音视频里的面试题整理为带出处的答案库和自测资料 | 面试题库、Agent Skill、来源核验 |
+| [Gleaner（拾穗）](https://github.com/EXIST-D/Gleaner) | 归档牛客真题与题解，筛选多平台面经并交给 Interview Bank 整理 | Python、面经采集、离线归档 |
 | [MedStatForge](https://github.com/EXIST-D/MedStatForge) | 可审计、可复现的医学统计 Agent + RAG 研究工作台 | Agent、RAG、医学统计 |
 | [WeiJin（未尽）](https://github.com/EXIST-D/WeiJin) | 融合文学书库、人格与长期记忆的本地个人 Agent 工作台 | Agent、RAG、人格、记忆 |
 | [SPSS Academic Workflow](https://github.com/EXIST-D/spss-academic-workflow) | 面向中文实证研究的 SPSS Agent Skill，覆盖统计分析、结果整理、LaTeX 论文与 PDF 输出 | SPSS、实证研究、Agent Skill |
-| [Interview Bank](https://github.com/EXIST-D/Interview-bank) | 从面试题截图提取题目，完成语义分类、同义题合并与来源核验，并生成答案版和自测版报告 | 面试题库、Agent Skill、知识整理 |
 
 ## 正在学习
 
