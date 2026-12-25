@@ -48,12 +48,12 @@
 
 | 项目 | 简介 | 关键词 |
 | --- | --- | --- |
+| [MedStatForge](https://github.com/EXIST-D/MedStatForge) | 可审计、可复现的医学统计 Agent + RAG 研究工作台 | Agent、RAG、医学统计 |
+| [SPSS Academic Workflow](https://github.com/EXIST-D/spss-academic-workflow) | 面向中文实证研究的 SPSS Agent Skill，覆盖统计分析、结果整理、LaTeX 论文与 PDF 输出 | SPSS、实证研究、Agent Skill |
 | [PixelCampus（像素校园）](https://github.com/EXIST-D/PixelCampus) | 以河北工程大学新校区为原型的 2D 多人像素网页游戏 | Phaser 3、TypeScript、程序化美术 |
 | [Interview Bank](https://github.com/EXIST-D/Interview-bank) | 将截图、网页和音视频里的面试题整理为带出处的答案库和自测资料 | 面试题库、Agent Skill、来源核验 |
 | [Gleaner（拾穗）](https://github.com/EXIST-D/Gleaner) | 归档牛客真题与题解，筛选多平台面经并交给 Interview Bank 整理 | Python、面经采集、离线归档 |
-| [MedStatForge](https://github.com/EXIST-D/MedStatForge) | 可审计、可复现的医学统计 Agent + RAG 研究工作台 | Agent、RAG、医学统计 |
 | [WeiJin（未尽）](https://github.com/EXIST-D/WeiJin) | 融合文学书库、人格与长期记忆的本地个人 Agent 工作台 | Agent、RAG、人格、记忆 |
-| [SPSS Academic Workflow](https://github.com/EXIST-D/spss-academic-workflow) | 面向中文实证研究的 SPSS Agent Skill，覆盖统计分析、结果整理、LaTeX 论文与 PDF 输出 | SPSS、实证研究、Agent Skill |
 
 ## 正在学习
 
